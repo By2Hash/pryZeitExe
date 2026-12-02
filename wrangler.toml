@@ -2,8 +2,20 @@ name = "zeit-exe"
 compatibility_date = "2025-01-01"
 pages_build_output_dir = "dist"
 
-# Catálogo en D1 (opcional; la demo funciona sin esto con el provider "mock").
-[[d1_databases]]
-binding = "DB"
-database_name = "zeit-catalogo"
-database_id = "REEMPLAZAR-CON-EL-ID-DE-TU-D1"
+# Catálogo en D1 — OPCIONAL.
+#
+# La demo funciona sin base de datos con el provider "mock" (products.json).
+# Dejá este bloque comentado hasta tener la base creada; si el binding apunta a
+# un database_id inexistente, el build de Cloudflare falla en el paso de deploy.
+#
+# Para activarlo:
+#   1. npx wrangler d1 create zeit-catalogo
+#   2. Copiar el database_id real acá abajo.
+#   3. npx wrangler d1 execute zeit-catalogo --remote --file=db/schema.sql
+#   4. npx wrangler d1 execute zeit-catalogo --remote --file=db/seed.sql
+#   5. Definir VITE_CATALOG_SOURCE=api en las variables del proyecto y redeployar.
+#
+# [[d1_databases]]
+# binding = "DB"
+# database_name = "zeit-catalogo"
+# database_id = "REEMPLAZAR-CON-EL-ID-DE-TU-D1"

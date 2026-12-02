@@ -55,7 +55,7 @@ npm run images       # fotos reales -> WebP responsive + blur
 ├─ functions/api/products.js   # Pages Function: GET /api/products (D1 + ETag)
 ├─ db/schema.sql               # tabla products
 ├─ db/seed.sql                 # catálogo de demo
-├─ wrangler.toml               # config de Pages + binding D1
+├─ wrangler.toml               # config de Pages (binding D1 opcional, comentado)
 ├─ public/
 │  ├─ brand/                   # mark, íconos, favicon, og.jpg, cart-mask.png
 │  └─ products/                # imágenes de producto (SVG de demo o WebP reales)
@@ -261,21 +261,39 @@ Probar la PWA: `npm run build && npm run preview`, abrir en Chrome y usar "Insta
    - **Framework preset:** Vite
    - **Build command:** `npm run build`
    - **Build output directory:** `dist`
-4. (Opcional) Catálogo real con D1:
+4. Deployá. `wrangler.toml` viene **sin bindings activos**, así que el build no depende de nada externo.
+
+> **Importante:** no dejes un `[[d1_databases]]` con un `database_id` de ejemplo. Wrangler lo valida contra la API y el deploy falla con `Failed: error occurred while running deploy command`. El binding está comentado a propósito en `wrangler.toml`.
+
+### (Opcional) Catálogo real con D1
+
+Recién cuando quieras que el stock viva en una base:
 
 ```bash
 npx wrangler d1 create zeit-catalogo
-# copiar el database_id en wrangler.toml
+# copiar el database_id real en wrangler.toml y descomentar el bloque [[d1_databases]]
 npx wrangler d1 execute zeit-catalogo --remote --file=db/schema.sql
 npx wrangler d1 execute zeit-catalogo --remote --file=db/seed.sql
 ```
 
-5. En el proyecto de Pages → **Settings → Environment variables** agregá
-   `VITE_CATALOG_SOURCE = api` y volvé a deployar (la variable se inlinea en el build).
+Después, en el proyecto de Pages → **Settings → Environment variables** agregá
+`VITE_CATALOG_SOURCE = api` y volvé a deployar (la variable se inlinea en el build).
 
-Sin D1, dejá `VITE_CATALOG_SOURCE` vacío y la demo funciona con el provider `mock`.
+Sin D1, dejá `VITE_CATALOG_SOURCE` sin definir o en `mock`: la demo funciona con
+`products.json` y el stock simulado.
 
-> Las Pages Functions de `functions/` se despliegan solas con el proyecto. `wrangler.toml` ya declara `pages_build_output_dir = "dist"` y el binding `DB`.
+> Las Pages Functions de `functions/` se despliegan solas con el proyecto.
+
+### Si el deploy sigue fallando
+
+- **Proyecto creado como Worker:** `wrangler deploy` busca un entrypoint de Worker y con un sitio estático falla. Hay que crear un proyecto **Pages** y conectar el repo.
+- **Alternativa manual:**
+
+```bash
+npm run build
+npx wrangler pages deploy dist --project-name <nombre-del-proyecto>
+```
+
 
 ---
 
