@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1250" viewBox="0 0 1000 1250" fill="none">
+<defs>
+<radialGradient id="light" cx="34%" cy="26%" r="72%">
+<stop offset="0" stop-color="#C7A15A" stop-opacity=".16"/>
+<stop offset=".55" stop-color="#C7A15A" stop-opacity=".04"/>
+<stop offset="1" stop-color="#0C0B0A" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="vignette" cx="50%" cy="46%" r="72%">
+<stop offset=".55" stop-color="#0C0B0A" stop-opacity="0"/>
+<stop offset="1" stop-color="#000000" stop-opacity=".55"/>
+</radialGradient>
+</defs>
+<rect width="1000" height="1250" fill="#100F0D"/>
+<rect width="1000" height="1250" fill="url(#light)"/>
+<rect width="1000" height="1250" fill="url(#vignette)"/>
+<g stroke="#F3EDE2" stroke-opacity=".62" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M392 566c0-118 216-118 216 0"/>
+    <rect x="300" y="556" width="400" height="286" rx="26"/>
+    <path d="M300 712h400"/>
+    <rect x="462" y="694" width="76" height="34" rx="8"/>
+    <path d="M300 760v56M700 760v56"/></g>
+<g stroke="#C7A15A" stroke-opacity=".55" stroke-width="3" stroke-linecap="round">
+<path d="M120 1120h96"/>
+</g>
+</svg>

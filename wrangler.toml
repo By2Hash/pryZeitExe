@@ -1,0 +1,9 @@
+name = "zeit-exe"
+compatibility_date = "2025-01-01"
+pages_build_output_dir = "dist"
+
+# Catálogo en D1 (opcional; la demo funciona sin esto con el provider "mock").
+[[d1_databases]]
+binding = "DB"
+database_name = "zeit-catalogo"
+database_id = "REEMPLAZAR-CON-EL-ID-DE-TU-D1"

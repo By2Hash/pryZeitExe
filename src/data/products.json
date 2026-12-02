@@ -1,0 +1,222 @@
+[
+  {
+    "id": "cinto",
+    "slug": "cinto-de-cuero-trenzado",
+    "name": "Cinto de cuero trenzado",
+    "category": "accesorios",
+    "price": 18500,
+    "currency": "ARS",
+    "stock": 4,
+    "sku": "ZE-ACC-01",
+    "tag": "nuevo",
+    "description": "Cuero trenzado a mano con hebilla de metal mate. Cintura 80 a 100 cm, regulable. El detalle que ordena cualquier outfit.",
+    "images": [
+      {
+        "src": "/products/cinto.svg",
+        "width": 1000,
+        "height": 1250,
+        "blur": ""
+      }
+    ],
+    "placeholder": true,
+    "updatedAt": "2026-12-01T13:40:00.000Z"
+  },
+  {
+    "id": "cartera",
+    "slug": "cartera-baguette-de-cuero",
+    "name": "Cartera baguette de cuero",
+    "category": "accesorios",
+    "price": 42900,
+    "currency": "ARS",
+    "stock": 2,
+    "sku": "ZE-ACC-02",
+    "tag": null,
+    "description": "Formato baguette, cuero vacuno con textura, cierre interno y correa corta para llevar al hombro. Entra lo esencial y sobra estilo.",
+    "images": [
+      {
+        "src": "/products/cartera.svg",
+        "width": 1000,
+        "height": 1250,
+        "blur": ""
+      }
+    ],
+    "placeholder": true,
+    "updatedAt": "2026-12-01T13:40:00.000Z"
+  },
+  {
+    "id": "lentes",
+    "slug": "lentes-ovaladas-tinta",
+    "name": "Lentes ovaladas tinta",
+    "category": "accesorios",
+    "price": 26400,
+    "currency": "ARS",
+    "stock": 0,
+    "sku": "ZE-ACC-03",
+    "tag": null,
+    "description": "Armazón liviano color tinta con lente negra categoría 3. Protección UV400 y estuche rígido incluido.",
+    "images": [
+      {
+        "src": "/products/lentes.svg",
+        "width": 1000,
+        "height": 1250,
+        "blur": ""
+      }
+    ],
+    "placeholder": true,
+    "updatedAt": "2026-12-01T13:40:00.000Z"
+  },
+  {
+    "id": "aros",
+    "slug": "aros-escultura-plata",
+    "name": "Aros escultura plata",
+    "category": "accesorios",
+    "price": 9800,
+    "currency": "ARS",
+    "stock": 7,
+    "sku": "ZE-ACC-04",
+    "tag": "nuevo",
+    "description": "Par de aros de acero quirúrgico bañado en plata, con forma irregular hecha a mano. Livianos, no se oxidan, no se pegan al teléfono.",
+    "images": [
+      {
+        "src": "/products/aros.svg",
+        "width": 1000,
+        "height": 1250,
+        "blur": ""
+      }
+    ],
+    "placeholder": true,
+    "updatedAt": "2026-12-01T13:40:00.000Z"
+  },
+  {
+    "id": "gorro",
+    "slug": "gorro-de-lana-crema",
+    "name": "Gorro de lana crema",
+    "category": "accesorios",
+    "price": 12500,
+    "currency": "ARS",
+    "stock": 3,
+    "sku": "ZE-ACC-05",
+    "tag": null,
+    "description": "Tejido acanalado en lana merino, puño doble y calce medio. Tono crema que combina con absolutamente todo.",
+    "images": [
+      {
+        "src": "/products/gorro.svg",
+        "width": 1000,
+        "height": 1250,
+        "blur": ""
+      }
+    ],
+    "placeholder": true,
+    "updatedAt": "2026-12-01T13:40:00.000Z"
+  },
+  {
+    "id": "remera",
+    "slug": "remera-oversize-marfil",
+    "name": "Remera oversize marfil",
+    "category": "ropa",
+    "price": 24900,
+    "currency": "ARS",
+    "stock": 6,
+    "sku": "ZE-ROP-01",
+    "tag": "nuevo",
+    "description": "Algodón peinado 24/1, calce oversize y costura reforzada en cuello. Color marfil, ese blanco que no es blanco.",
+    "images": [
+      {
+        "src": "/products/remera.svg",
+        "width": 1000,
+        "height": 1250,
+        "blur": ""
+      }
+    ],
+    "placeholder": true,
+    "updatedAt": "2026-12-01T13:40:00.000Z"
+  },
+  {
+    "id": "camisa",
+    "slug": "camisa-de-lino-negra",
+    "name": "Camisa de lino negra",
+    "category": "ropa",
+    "price": 39900,
+    "currency": "ARS",
+    "stock": 1,
+    "sku": "ZE-ROP-02",
+    "tag": null,
+    "description": "Lino con mezcla de viscosa, caída fluida y botones de nácar. Un talle M, holgada. Se usa suelta o anudada.",
+    "images": [
+      {
+        "src": "/products/camisa.svg",
+        "width": 1000,
+        "height": 1250,
+        "blur": ""
+      }
+    ],
+    "placeholder": true,
+    "updatedAt": "2026-12-01T13:40:00.000Z"
+  },
+  {
+    "id": "buzo",
+    "slug": "buzo-franela-topo",
+    "name": "Buzo franela topo",
+    "category": "ropa",
+    "price": 34500,
+    "currency": "ARS",
+    "stock": 5,
+    "sku": "ZE-ROP-03",
+    "tag": null,
+    "description": "Franela de algodón frisado por dentro, capucha forrada y bolsillo canguro. Gris topo, talle unisex.",
+    "images": [
+      {
+        "src": "/products/buzo.svg",
+        "width": 1000,
+        "height": 1250,
+        "blur": ""
+      }
+    ],
+    "placeholder": true,
+    "updatedAt": "2026-12-01T13:40:00.000Z"
+  },
+  {
+    "id": "panuelo",
+    "slug": "panuelo-de-seda-archive",
+    "name": "Pañuelo de seda archive",
+    "category": "accesorios",
+    "price": 15900,
+    "currency": "ARS",
+    "stock": 2,
+    "sku": "ZE-ACC-06",
+    "tag": null,
+    "description": "Seda liviana 90x90 cm con estampa original. Al cuello, en el pelo o atado a la cartera: tres accesorios en uno.",
+    "images": [
+      {
+        "src": "/products/panuelo.svg",
+        "width": 1000,
+        "height": 1250,
+        "blur": ""
+      }
+    ],
+    "placeholder": true,
+    "updatedAt": "2026-12-01T13:40:00.000Z"
+  },
+  {
+    "id": "falda",
+    "slug": "falda-midi-satinada",
+    "name": "Falda midi satinada",
+    "category": "ropa",
+    "price": 37500,
+    "currency": "ARS",
+    "stock": 0,
+    "sku": "ZE-ROP-04",
+    "tag": null,
+    "description": "Satén con caída pesada, cintura elástica interna y largo midi. Talle S. Ideal de día con zapatillas y de noche con sandalias.",
+    "images": [
+      {
+        "src": "/products/falda.svg",
+        "width": 1000,
+        "height": 1250,
+        "blur": ""
+      }
+    ],
+    "placeholder": true,
+    "updatedAt": "2026-12-01T13:40:00.000Z"
+  }
+]

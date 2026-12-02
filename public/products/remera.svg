@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1250" viewBox="0 0 1000 1250" fill="none">
+<defs>
+<radialGradient id="light" cx="34%" cy="26%" r="72%">
+<stop offset="0" stop-color="#C7A15A" stop-opacity=".16"/>
+<stop offset=".55" stop-color="#C7A15A" stop-opacity=".04"/>
+<stop offset="1" stop-color="#0C0B0A" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="vignette" cx="50%" cy="46%" r="72%">
+<stop offset=".55" stop-color="#0C0B0A" stop-opacity="0"/>
+<stop offset="1" stop-color="#000000" stop-opacity=".55"/>
+</radialGradient>
+</defs>
+<rect width="1000" height="1250" fill="#100F0D"/>
+<rect width="1000" height="1250" fill="url(#light)"/>
+<rect width="1000" height="1250" fill="url(#vignette)"/>
+<g stroke="#F3EDE2" stroke-opacity=".62" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M410 300l-84 44-56 152 96 34 12-44v454h244V486l12 44 96-34-56-152-84-44c-44 52-136 52-180 0Z"/>
+    <path d="M438 306c26 30 98 30 124 0" opacity=".5"/></g>
+<g stroke="#C7A15A" stroke-opacity=".55" stroke-width="3" stroke-linecap="round">
+<path d="M120 1120h96"/>
+</g>
+</svg>
